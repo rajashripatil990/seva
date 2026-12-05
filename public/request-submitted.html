@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request Submitted – Seva Foundation</title>
+    <meta name="description" content="Confirmation of your submitted help request with Seva Foundation." />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="public-page">
+    <header class="app-topbar">
+      <div class="topbar-brand-group">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a href="/index.html" class="topbar-brand">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s-6.5-4.2-8.5-8.8C2.1 8.9 4.4 5.5 7.7 5.5c1.8 0 3.2.9 4.3 2.2 1.1-1.3 2.5-2.2 4.3-2.2 3.3 0 5.6 3.4 4.2 6.7C18.5 16.8 12 21 12 21z"/>
+              <path d="M12 9.5v5M9.5 12h5"/>
+            </svg>
+          </span>
+          <span>Seva Foundation</span>
+        </a>
+      </div>
+      <nav class="topbar-nav" aria-label="Primary navigation">
+        <a href="/index.html">Home</a>
+        <a href="/categories.html">Assistance Categories</a>
+        <a href="/submit-request.html">Submit Help Request</a>
+        <a href="/admin-dashboard.html">Admin Dashboard</a>
+      </nav>
+    </header>
+
+    <nav class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation">
+      <a href="/index.html">Home</a>
+      <a href="/categories.html">Assistance Categories</a>
+      <a href="/submit-request.html">Submit Help Request</a>
+      <a href="/admin-dashboard.html">Admin Dashboard</a>
+    </nav>
+
+    <main class="page-band">
+      <div class="container">
+        <div class="confirmation-wrap">
+          <section class="confirmation-card" id="confirmation-loading">
+            <div class="loading-state">
+              <span class="spinner"></span>
+              <span>Verifying submitted request details...</span>
+            </div>
+          </section>
+
+          <section class="confirmation-card hidden" id="confirmation-success" aria-labelledby="confirmation-heading">
+            <div class="confirmation-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <h1 class="confirmation-title" id="confirmation-heading">Your Request Has Been Submitted Successfully!</h1>
+            <p class="confirmation-message">
+              Thank you for contacting Seva Foundation. Your request has been received successfully.
+            </p>
+
+            <div class="confirmation-summary" aria-label="Submitted request details">
+              <div class="confirmation-row">
+                <span class="confirmation-label">Request ID</span>
+                <span class="confirmation-value font-mono" id="conf-request-id">—</span>
+              </div>
+              <div class="confirmation-row">
+                <span class="confirmation-label">Assistance Category</span>
+                <span class="confirmation-value" id="conf-category">—</span>
+              </div>
+              <div class="confirmation-row">
+                <span class="confirmation-label">Request Status</span>
+                <span id="conf-status">—</span>
+              </div>
+            </div>
+
+            <div class="confirmation-actions">
+              <a href="/index.html" class="btn btn-primary">Back to Home</a>
+            </div>
+          </section>
+
+          <section class="confirmation-card hidden" id="confirmation-error" aria-labelledby="confirmation-error-heading">
+            <h1 class="confirmation-title" id="confirmation-error-heading">Confirmation Unavailable</h1>
+            <p class="confirmation-message" id="confirmation-error-text">
+              We could not verify a submitted help request for this link.
+            </p>
+            <div class="confirmation-actions">
+              <a href="/submit-request.html" class="btn btn-secondary">Submit Help Request</a>
+              <a href="/index.html" class="btn btn-primary">Back to Home</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="public-footer">
+      <div class="public-footer-inner">
+        <div class="public-footer-brand">Seva Foundation – NGO Management Software</div>
+        <div class="public-footer-links">
+          <a href="/index.html">Home</a>
+          <a href="/categories.html">Assistance Categories</a>
+          <a href="/submit-request.html">Submit Help Request</a>
+          <a href="/admin-dashboard.html">Admin Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/common.js"></script>
+    <script src="/js/request-submitted.js"></script>
+  </body>
+</html>

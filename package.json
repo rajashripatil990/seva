@@ -1,0 +1,20 @@
+{
+  "name": "seva-foundation-ngo-management",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "init-db": "node database/db.js --init",
+    "verify": "node scripts/verify-app.js",
+    "build": "node scripts/build.js",
+    "lint": "node scripts/lint.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "sql.js": "^1.17.0"
+  }
+}
